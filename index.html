@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Anisa ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
+body{
+background:linear-gradient(135deg,#ff4d88,#ff8fb1,#ffd6e3);
+color:#fff;
+overflow-x:hidden;
+overflow-y:auto;
+}
+.page{
+display:none;
+min-height:100vh;
+padding:30px 15px;
+align-items:center;
+justify-content:center;
+}
+.page.active{display:flex}
+.card{
+width:100%;
+max-width:950px;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(15px);
+border-radius:25px;
+padding:30px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+h1,h2{text-align:center;margin-bottom:15px}
+p{line-height:1.9;margin:15px 0;text-align:justify}
+.btns{text-align:center;margin-top:20px}
+button{
+padding:12px 25px;border:none;border-radius:30px;
+cursor:pointer;font-weight:bold;margin:5px;
+}
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+.photo{
+height:220px;background:rgba(255,255,255,.2);
+border-radius:15px;display:flex;align-items:center;justify-content:center;
+}
+.hearts{position:fixed;inset:0;pointer-events:none}
+.heart{position:absolute;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(120vh);opacity:0}}
+#musicBtn{position:fixed;top:10px;right:10px;z-index:999}
+@media(max-width:768px){
+.page{align-items:flex-start;padding-top:70px;padding-bottom:40px}
+.card{padding:20px}
+.gallery{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+<button id="musicBtn" onclick="toggleMusic()">🎵 Musik</button>
+
+<audio id="bgm" loop>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<div class="page active"><div class="card">
+<h1>Untuk Anisa ❤️</h1>
+<p>Anisa, empat bulan bersamamu adalah salah satu bagian terindah dalam hidupku. Setiap hari terasa lebih berarti sejak kamu hadir dan menemani langkah-langkah kecilku.</p>
+<p>Website ini aku buat khusus untukmu sebagai hadiah sederhana, namun penuh ketulusan dan cinta.</p>
+<div class="btns"><button onclick="next()">Lanjut ❤️</button></div>
+</div></div>
+
+<div class="page"><div class="card">
+<h2>Alasan Aku Mencintaimu 💕</h2>
+<p>Aku mencintaimu karena caramu membuat hari biasa menjadi luar biasa. Senyummu selalu berhasil membuatku tenang.</p>
+<p>Semakin lama mengenalmu, semakin banyak alasan yang membuatku bersyukur memilikimu.</p>
+<div class="btns"><button onclick="prev()">Kembali</button><button onclick="next()">Lanjut</button></div>
+</div></div>
+
+<div class="page"><div class="card">
+<h2>Perjalanan Kita 🌹</h2>
+<p>Dari awal perkenalan hingga sekarang, setiap momen selalu memiliki cerita tersendiri.</p>
+<p>Aku berharap perjalanan ini terus berlanjut dan menjadi kisah indah yang panjang.</p>
+<div class="btns"><button onclick="prev()">Kembali</button><button onclick="next()">Lanjut</button></div>
+</div></div>
+
+<div class="page"><div class="card">
+<h2>Surat Untukmu 💌</h2>
+<p>Terima kasih telah hadir dan menjadi bagian penting dalam hidupku.</p>
+<p>Aku mungkin tidak sempurna, tetapi aku akan selalu berusaha menjadi yang terbaik untukmu.</p>
+<div class="btns"><button onclick="prev()">Kembali</button><button onclick="next()">Lanjut</button></div>
+</div></div>
+
+<div class="page"><div class="card">
+<h2>Kenangan Indah 📸</h2>
+<div class="gallery">
+<div class="photo">Foto 1</div>
+<div class="photo">Foto 2</div>
+<div class="photo">Foto 3</div>
+<div class="photo">Foto 4</div>
+</div>
+<p>Ganti kotak ini dengan foto-foto kalian agar lebih berkesan.</p>
+<div class="btns"><button onclick="prev()">Kembali</button><button onclick="next()">Lanjut</button></div>
+</div></div>
+
+<div class="page"><div class="card">
+<h2>Mini Game 🎮</h2>
+<p>Siapa nama pacar Anisa?</p>
+<button onclick="jawab(true)">Afriatsyah Nasra Perdana ❤️</button>
+<button onclick="jawab(false)">Bukan</button>
+<p id="hasil"></p>
+<div class="btns"><button onclick="prev()">Kembali</button><button onclick="next()">Lanjut</button></div>
+</div></div>
+
+<div class="page"><div class="card">
+<h2>Janji Masa Depan ✨</h2>
+<p>Aku berjanji akan selalu berusaha menjaga dan menghargaimu.</p>
+<p>Aku ingin terus berjalan bersamamu dan membuat lebih banyak kenangan indah.</p>
+<div class="btns"><button onclick="prev()">Kembali</button><button onclick="next()">Lanjut</button></div>
+</div></div>
+
+<div class="page"><div class="card">
+<h1>Selamanya Untukmu ❤️</h1>
+<p>Terima kasih sudah menjadi bagian terindah dalam hidupku selama empat bulan ini.</p>
+<p>Aku akan selalu memilihmu, hari ini, besok, dan seterusnya.</p>
+<hr style="margin:20px 0">
+<h2>Afriatsyah Nasra Perdana</h2>
+<p style="text-align:center">Yang akan selalu memilihmu ❤️</p>
+<div class="btns"><button onclick="prev()">Kembali</button></div>
+</div></div>
+
+<script>
+let current=0;
+const pages=document.querySelectorAll('.page');
+function show(i){
+pages.forEach(p=>p.classList.remove('active'));
+pages[i].classList.add('active');
+window.scrollTo(0,0);
+}
+function next(){if(current<pages.length-1){current++;show(current);}}
+function prev(){if(current>0){current--;show(current);}}
+function jawab(ok){
+document.getElementById('hasil').innerText=ok?'🥰 Benar!':'😝 Salah!';
+}
+function toggleMusic(){
+const a=document.getElementById('bgm');
+if(a.paused)a.play(); else a.pause();
+}
+setInterval(()=>{
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML='❤️';
+h.style.left=Math.random()*100+'vw';
+h.style.fontSize=(15+Math.random()*20)+'px';
+h.style.animationDuration=(4+Math.random()*5)+'s';
+document.getElementById('hearts').appendChild(h);
+setTimeout(()=>h.remove(),9000);
+},300);
+</script>
+</body>
+</html>
